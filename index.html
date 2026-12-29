@@ -1,0 +1,81 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>The Good Samaritan - Endless Mission</title>
+    <link rel="stylesheet" href="/src/style.css">
+</head>
+<body>
+    <div id="game">
+
+        <div id="title-screen">
+            <h1>THE GOOD SAMARITAN</h1>
+            <p>THE MISSION CONTINUES</p>
+            <p class="subtitle">RUN • SERVE • INSPIRE</p>
+            <button id="start-button">START RUN</button>
+        </div>
+
+        <!-- INSTRUCTION SCREEN -->
+        <div id="instruction-screen" class="hidden">
+            <h1>HOW TO PLAY</h1>
+
+            <div class="instruction-item">
+                <span>⬅️</span>
+                <p>SWIPE LEFT — Move left</p>
+            </div>
+
+            <div class="instruction-item">
+                <span>➡️</span>
+                <p>SWIPE RIGHT — Move right</p>
+            </div>
+
+            <div class="instruction-item">
+                <span>⬆️</span>
+                <p>SWIPE UP — Jump over obstacles</p>
+            </div>
+
+            <div class="instruction-item">
+                <span>⬇️</span>
+                <p>SWIPE DOWN — Slide under obstacles</p>
+            </div>
+
+            <p class="instruction-tip">
+                Collect golden compassion tokens and avoid obstacles!
+            </p>
+
+            <button id="play-button">LET'S RUN</button>
+        </div>
+
+        <!-- GAME SCREEN -->
+        <div id="game-ui" class="hidden">
+
+            <div id="top-hud">
+                <div class="hud-box">
+                    <small>DISTANCE</small>
+                    <strong id="distance">0 m</strong>
+                </div>
+
+                <div class="hud-box">
+                    <small>COMPASSION</small>
+                    <strong id="compassion-score">0</strong>
+                </div>
+            </div>
+
+            <div id="message">Your mission continues. Help those in need!</div>
+
+            <div id="game-over" class="hidden">
+                <h1>MISSION ENDED</h1>
+                <p id="final-score">Distance: 0 m</p>
+                <p id="final-compassion">Compassion: 0</p>
+                <button id="restart-button">RUN AGAIN</button>
+            </div>
+
+        </div>
+
+    </div>
+
+    <script type="module" src="/src/main.js"></script>
+</body>
+</html>
